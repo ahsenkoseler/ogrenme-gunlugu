@@ -6,3 +6,4 @@ Yeni öğrendiğim kavramları ve yöntemleri kısa notlar hâlinde topladığı
 
 | Tarih | Konu | Not dosyası |
 |---|---|---|
+| 18.12.2026 | Python List Comprehension | [listeler/list-comprehension.md](listeler/list-comprehension.md) |
